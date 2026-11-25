@@ -14,7 +14,6 @@
 
 # Firmware
 PRODUCT_PACKAGES += \
-    lp5521 \
     bq27520_atl \
     bq27520_lgc
 
